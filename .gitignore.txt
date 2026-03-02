@@ -1,0 +1,10 @@
+# Ignore compiled Java files
+*.class
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Ignore bin folder
+bin/
